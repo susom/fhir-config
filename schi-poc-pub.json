@@ -1,0 +1,12 @@
+{
+  "keys": [
+	{
+	      "kty": "RSA",
+	      "alg": "RS256",
+	      "use": "sig",
+	      "kid": "schi-pocfhir-key-2026-11",
+      "n": "voqwCXiJc4BIvbSnQdsJ3jZFVhbGT8qIoJzCxG45dQSVecjSigkfRcjnuGOi5_7jHZL4phMH3NZiPaA0FIvXaFK71NrFaqtr47LecXI6uhDZ4q5NNlTKsH0AKPYziYwnRgU8B8Zsusr-z9DNZCRIwJR1O-PJK2a8FF9LhE0qZnDrXjNyET7Y0UrsAFxRSYeuarJU8msGtkN6D6YOey-ELHYlDmi4Al558C8KgIv_9ewbpmrEQzo3f5W6wfnat-avEIQC8pkHm6PnB8XkeIpw0tlr7LhQ4Ny5juEQ_vhJ7YhUORz6YQNYjvLCVyEOMMRtd2EtEP9vqeB7JyALh2MvkR04njM2oRIqf5PzAFUGYatCH0y3pc5qQX-Gn6BZCdxVlJP5hJd-tbrnvi2WLYfUyeYvOgl9MLdHGPO5hDtfaVXz9_JnAxavDWLtvWMTF5mPXzfQTMgQZq10Sc6kKgzi312n2gC2503nWvg7ytOVyC-eSMR1XTU4Qm4owQYDRQXp",
+	      "e": "AQAB"
+	}
+  ]
+}
